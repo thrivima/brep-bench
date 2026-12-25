@@ -1,7 +1,14 @@
 +++
 title = "An elliptic cylinder shrunk past its curvature"
 tags = ["offset", "shrink", "ellipse", "self-intersection"]
-settled = false
+
+[volume]
+value = 15.313384736190201
+exact = "no closed form: cadrs and leancad, built independently from this description, agree to 5.4e-10 (their mean)"
+
+[area]
+value = 51.93201318329393
+exact = "no closed form: cadrs and leancad, built independently from this description, agree to 9.1e-11 (their mean)"
 +++
 
 The elliptic cylinder of `geometry/elliptic-cylinder`, the ellipse x²/25 + y²/9 ≤ 1 in the plane

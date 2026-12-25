@@ -2,7 +2,14 @@
 title = "A torus tumbled through space"
 tags = ["swept", "solid-sweep", "tumble", "torus", "envelope"]
 origin = "geomsolver rust/examples/swept_tumble.sv"
-settled = false
+
+[volume]
+value = 25.27507275051922
+exact = "no closed form: cadrs and leancad, built independently from this description, agree to 9.4e-10 (their mean)"
+
+[area]
+value = 59.17960871619888
+exact = "no closed form: cadrs and leancad, built independently from this description, agree to 2.4e-9 (their mean)"
 +++
 
 The solid a torus fills as it tumbles: it turns about one axis while being watched from a frame that

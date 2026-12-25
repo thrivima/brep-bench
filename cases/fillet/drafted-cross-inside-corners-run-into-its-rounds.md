@@ -2,7 +2,14 @@
 title = "A drafted cross's inside corners filled on into its rounds"
 tags = ["fillet", "round", "concave", "tangent-chain", "draft", "union", "cylinder", "sphere", "planar"]
 origin = "geomsolver #1065, item 2 (NIST CTC-02's shell, where its corner fills meet the floor round)"
-settled = false
+
+[volume]
+value = 292043.602082646
+exact = "no closed form: kentron and leancad, built independently from this description, agree to 9.2e-15 (their mean)"
+
+[area]
+value = 29498.948030067026
+exact = "no closed form: kentron and leancad, built independently from this description, agree to 5.1e-12 (their mean)"
 +++
 
 A cross of two bars standing on the plane z = 0, each 40 high, with its four walls leaning 2° in

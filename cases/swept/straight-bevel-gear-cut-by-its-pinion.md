@@ -1,7 +1,14 @@
 +++
 title = "A straight bevel gear's tooth space cut by its pinion"
 tags = ["swept", "solid-sweep", "generating", "gear", "bevel", "envelope", "boolean", "cut"]
-settled = false
+
+[volume]
+value = 11803.804464403136
+exact = "no closed form: cadrs and leancad, built independently from this description, agree to 1.8e-11 (their mean)"
+
+[area]
+value = 5510.103282372362
+exact = "no closed form: cadrs and leancad, built independently from this description, agree to 2.7e-11 (their mean)"
 +++
 
 A bevel gear blank with one tooth space cut by a tooth of its pinion turning in mesh with it, as a
