@@ -2,7 +2,14 @@
 title = "An oblique torus tumble through a full turn"
 tags = ["swept", "solid-sweep", "tumble", "torus", "regression"]
 origin = "geomsolver 55e64186 tumbling-torus failure isolation; docs/tumbling-torus-regressions.md"
-settled = false
+
+[volume]
+value = 23.67388581448511
+exact = "no closed form: leancad and occt-rs (OCCT-Rust 9fa147a), built independently from this description, agree to 7.3e-11 (their mean); cadrs is 1.7e-8 from both"
+
+[area]
+value = 149.38818072085888
+exact = "no closed form: leancad and occt-rs (OCCT-Rust 9fa147a), built independently from this description, agree to 2.4e-10 (their mean); cadrs is 1.4e-8 from both"
 +++
 
 The initial torus is centered at (3, 0, 2), with axis parallel to z, major radius 1 and tube radius

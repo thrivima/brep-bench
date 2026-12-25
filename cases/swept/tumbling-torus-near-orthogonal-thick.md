@@ -2,7 +2,14 @@
 title = "A thicker torus under the nearly perpendicular tumble"
 tags = ["swept", "solid-sweep", "tumble", "torus", "regression"]
 origin = "geomsolver 55e64186 tumbling-torus failure isolation; docs/tumbling-torus-regressions.md"
-settled = false
+
+[volume]
+value = 27.02491502187046
+exact = "no closed form: leancad and occt-rs (OCCT-Rust 9fa147a), built independently from this description, agree to 4.7e-11 (their mean); cadrs is 1.6e-8 from both"
+
+[area]
+value = 168.90537554626994
+exact = "no closed form: leancad and occt-rs (OCCT-Rust 9fa147a), built independently from this description, agree to 3.3e-11 (their mean); cadrs is 8.6e-9 from both"
 +++
 
 The initial torus is centered at (2.02, 0, 1), with axis parallel to z, major radius 1 and tube
